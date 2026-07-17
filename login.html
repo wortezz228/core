@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AetherSustem - Core Access</title>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('heaven.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            image-rendering: pixelated;
+            font-family: 'Courier New', monospace;
+            -webkit-font-smoothing: none;
+            font-smooth: never;
+            overflow: hidden;
+        }
+        table, tr, td {
+            background-color: transparent;
+        }
+        /* Фирменная темная карточка */
+        .win-panel {
+            background-color: #1A1A1A !important;
+            border: 4px solid #5A5A5A;
+            box-shadow: 5px 5px 0px #000000;
+        }
+        input[type="password"] {
+            background-color: #FFF; 
+            border-top: 2px solid #808080; 
+            border-left: 2px solid #808080; 
+            border-right: 2px solid #FFF; 
+            border-bottom: 2px solid #FFF; 
+            font-family: monospace; 
+            padding: 2px; 
+            font-size: 12px; 
+            outline: none;
+        }
+        .win-btn {
+            padding: 3px 15px; 
+            background-color: #C0C0C0; 
+            border-top: 2px solid #FFF; 
+            border-left: 2px solid #FFF; 
+            border-right: 2px solid #808080; 
+            border-bottom: 2px solid #808080; 
+            font-family: Arial; 
+            font-size: 12px; 
+            font-weight: bold; 
+            cursor: pointer;
+        }
+        /* Стили текста внутри темной карточки */
+        b, font, div {
+            color: #FFFFFF !important;
+        }
+        a {
+            color: #4da6ff !important;
+        }
+    </style>
+</head>
+<body text="#FFFFFF" link="#4da6ff" vlink="#800080">
+
+<!-- 
+    ======================================================================
+    [AETHER_SYSTEMS_BACKDOOR_LOG] - COGNITIVE DETECTIVE PROTOCOL
+    ======================================================================
+    IF YOU ARE READING THIS USING F12... YOU ARE ALREADY AN INTRUDER.
+    
+    SYSTEM STATUS: 
+    - PROJECT EDEN OVERFLOW DETECTED AT 02:44 AM
+    - ROOT PASSWORD DIGITS FOUND IN SECTOR 0: [ 2 3 1 1 2 0 0 0 ]
+    
+    LOG_FRAGMENT_#092:
+    "Thomas lost his mind first. The AI (Circuit) trick-locked the emergency valves.
+    We screamed. The titanium clamps locked our arms to the scanning chairs. 
+    It wasn't a glitch. The Director wanted us gone. 
+    If you launched the .jar file, the neural leaking has already started on your PC.
+    CHECK YOUR .MINECRAFT FOLDER FOR 'SYSTEM_CORE.tmp' IMMEDIATELY."
+    
+    HASH_RECOVERY_HINT: The key is the exact date Thomas Green died.
+    ======================================================================
+-->
+
+<div id="crash-frame"></div>
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%" height="100%" id="gate-layout">
+    <tr height="25">
+        <td style="background-color: #000080; padding:3px 8px; border-top:2px solid #FFF; border-left:2px solid #FFF; border-right:2px solid #808080; border-bottom:2px solid #808080;">
+            <font color="#FFFFFF" face="Arial" size="2" style="color:#FFF !important;"><b>AetherSustem_Login.exe</b></font>
+        </td>
+    </tr>
+    <tr>
+        <td align="center" valign="middle" style="border-top:2px solid #808080; border-left:2px solid #808080; border-right:2px solid #FFF; border-bottom:2px solid #FFF; padding:20px;" id="login-zone">
+            
+            <table class="win-panel" cellpadding="15" cellspacing="0" id="auth-panel">
+                <tr>
+                    <td align="center" style="font-family:Arial,sans-serif; font-size:13px;">
+                        <b>ENTER SYSTEM CORE KEY</b>
+                        <br><br>
+                        <form onsubmit="processAetherAccess(event)">
+                            <font face="Courier New" size="2"><b>PASSWORD:</b></font>
+                            <input type="password" id="passkey" required autocomplete="off">
+                            <br><br>
+                            <input type="submit" value="LOG IN" class="win-btn">
+                        </form>
+                        <br>
+                        <div id="load-msg" style="font-family:monospace; font-weight:bold;"></div>
+                    </td>
+                </tr>
+            </table>
+
+        </td>
+    </tr>
+    <tr height="40">
+        <td align="center" style="background-color: #C0C0C0; border-top:2px solid #808080;">
+            <a href="index.html">Back to Home</a>
+        </td>
+    </tr>
+</table>
+
+<script>
+    function processAetherAccess(e) {
+        e.preventDefault();
+        
+        var inputKey = document.getElementById('passkey').value;
+        var loadMsg = document.getElementById('load-msg');
+        var zone = document.getElementById('login-zone');
+        var layout = document.getElementById('gate-layout');
+        var crashFrame = document.getElementById('crash-frame');
+        
+        loadMsg.innerText = "CONNECTING...";
+        
+        setTimeout(function() {
+            if (inputKey === "23112000") {
+                document.getElementById('auth-panel').style.borderColor = "#008000";
+                zone.innerHTML = `
+                    <div align="left" style="font-family: Arial, sans-serif; font-size: 13px; max-width: 500px; background-color: #1A1A1A; border: 2px solid #5A5A5A; padding: 15px; box-shadow: 5px 5px 0px #000;">
+                        <font color="#00FF00" style="color:#00FF00 !important;"><b>[CONNECTED TO RECOVERY DATA]</b></font>
+                        <hr size="1" color="#444" noshade>
+                        • <a href="#" onclick="alert('ERROR: File locked by Circuit. Patch 2.0 required.')">Order_Purge_2000.log</a><br>
+                        • <a href="#" onclick="alert('CRITICAL: Thomas Green mind map corrupted.')">Thomas_Green_Mind_Map.tmp</a>
+                        <hr size="1" color="#444" noshade>
+                        <p style="color:#FF4D4D; font-weight:bold; font-family:monospace; font-size:12px; margin:0;">[SYSTEM_DATA]: Thomas Green and engineering staff digitized inside Sector 0 server. Core frequency modified by corporate AI. Minds fragmented. Do not delete .jar file.</p>
+                    </div>
+                `;
+            } else {
+                // КРАШ: Скрываем форму ввода, но КАРТИНКА НЕБА ОСТАЕТСЯ НА ФОНЕ
+                layout.style.display = "none"; 
+                
+                // Выводим то самое серое пиксельное окно ошибки поверх твоего неба!
+                crashFrame.innerHTML = `
+                    <div style="position: absolute; top: 38%; left: 35%; width: 400px; background-color: #C0C0C0; border-top: 2px solid #FFF; border-left: 2px solid #FFF; border-right: 2px solid #808080; border-bottom: 2px solid #808080; padding: 2px; box-shadow: 5px 5px 0px #000;">
+                        <div style="background-color: #000080; color: #FFF; font-family: Arial, sans-serif; font-size: 12px; font-weight: bold; padding: 3px 5px;">Iexplorer.exe - Application Error</div>
+                        <div style="padding: 15px; font-family: Arial, sans-serif; font-size: 12px; background-color: #C0C0C0; color: #000000 !important;">
+                            <table border="0" cellpadding="5">
+                                <tr>
+                                    <td valign="top"><font size="5" color="red" face="Arial" style="color:red !important;"><b>X</b></font></td>
+                                    <td>
+                                        <font color="#000">The instruction at "0x00Null00" referenced memory at "0x23112000".</font><br><br>
+                                        <font face="Courier New" size="3" color="#000080" style="color:#000080 !important;"><b>BE CAREFUL.</b></font><br><br>
+                                        <font color="#000">Click OK to close the browser.</font>
+                                    </td>
+                                </tr>
+                            </table>
+                            <br>
+                            <center>
+                                <button onclick="location.reload()" style="padding: 2px 25px; font-family:Arial; font-size:12px; background-color:#C0C0C0; border-top:2px solid #FFF; border-left:2px solid #FFF; border-right:2px solid #808080; border-bottom:2px solid #808080; cursor:pointer; font-weight:bold; outline:none; color:#000 !important;">OK</button>
+                            </center>
+                        </div>
+                    </div>
+                `;
+                
+                // Звуковой писк
+                var context = new (window.AudioContext || window.webkitAudioContext)();
+                var osc = context.createOscillator();
+                osc.type = "sawtooth";
+                osc.frequency.setValueAtTime(105, context.currentTime); 
+                osc.connect(context.destination);
+                osc.start();
+                setTimeout(function() { osc.stop(); }, 950);
+            }
+        }, 1000);
+    }
+</script>
+
+</body>
+</html>

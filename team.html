@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AetherSustem - Staff Records</title>
+    <style>
+        /* Общие ретро-настройки для всего экрана */
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('heaven.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            image-rendering: pixelated;
+            font-family: 'Courier New', monospace;
+            -webkit-font-smoothing: none;
+            font-smooth: never;
+            overflow: hidden;
+        }
+        /* Принудительно очищаем фоны стандартных ячеек */
+        table, tr, td {
+            background-color: transparent;
+        }
+        /* Твоя фирменная темная карточка-окно из index.html */
+        .dark-card {
+            background-color: #1A1A1A !important; /* Угольно-черный графит */
+            border: 4px solid #5A5A5A;
+            box-shadow: 5px 5px 0px #000000;
+        }
+        /* Серые контурные блоки для сотрудников (чтобы они выделялись внутри окна) */
+        .staff-border {
+            border: 1px solid #444444;
+            margin-bottom: 15px;
+        }
+        /* Жестко перекрашиваем весь текст, списки и заголовки в БЕЛЫЙ цвет */
+        h2, p, font, td, i, b, span, li, ul {
+            color: #FFFFFF !important;
+        }
+        /* Фирменные неоновые синие ретро-ссылки */
+        a {
+            color: #4da6ff !important;
+            text-decoration: underline;
+        }
+        a:hover {
+            color: #ff4d4d !important;
+        }
+    </style>
+</head>
+<body text="#FFFFFF" link="#4da6ff" vlink="#800080">
+
+<table border="0" cellpadding="0" cellspacing="0" width="100%" height="100%">
+    <!-- Синяя ретро-шапка окна -->
+    <tr height="25">
+        <td style="background-color: #000080; padding:3px 8px; border-top:2px solid #FFF; border-left:2px solid #FFF; border-right:2px solid #808080; border-bottom:2px solid #808080;">
+            <font color="#FFFFFF" face="Arial" size="2"><b>AetherSustem_Staff_Registry.db</b></font>
+        </td>
+    </tr>
+    <!-- Главная контентная область -->
+    <tr>
+        <td align="center" valign="top" style="border-top:2px solid #808080; border-left:2px solid #808080; border-right:2px solid #FFF; border-bottom:2px solid #FFF; padding:25px; overflow-y:scroll;">
+            
+            <!-- Темная карточка, один в один повторяющая стиль главной страницы -->
+            <table class="dark-card" cellpadding="20" cellspacing="0" width="650">
+                <tr>
+                    <td align="left">
+                        <h2>AetherSustem Personnel Archive</h2>
+                        <hr size="1" color="#444444" noshade>
+                        <br>
+
+                        <!-- КАРТОЧКА КАЗНЕННОГО ДИРЕКТОРА (Выделена кроваво-красным контуром) -->
+                        <table border="2" cellpadding="8" cellspacing="0" width="100%" style="border-color:#FF0000; margin-bottom:20px;">
+                            <tr>
+                                <td width="60" bgcolor="#000" align="center" style="background-color:#000000 !important;">
+                                    <img width="50" height="60" style="image-rendering:pixelated;" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAKCAYAAACwEB6RAAAAK0lEQVQYV2M0Nhb6z4AGmCBMmBJMGFmFCVMuI6swYcolgKzChCmXALIKvwsA6WcHCf698pQAAAAASUVORK5CYII=">
+                                </td>
+                                <td>
+                                    <font color="#FF0000" face="Courier New" size="2" style="color:#FF0000 !important;">
+                                        <b>POSITION:</b> Managing Director / CEO<br>
+                                        <b>NAME:</b> Edward Vance<br>
+                                        <b>STATUS:</b> <span style="color:#FF0000 !important;">CORE_HIJACKED_BY_CIRCUIT</span><br>
+                                        <hr size="1" color="#FF0000" noshade>
+                                        <i>[CIRCUIT_LOG]: Vance ordered the lockdown of Sector 0 execution chairs to eliminate the spies. His neural patterns were forcefully burned into the system matrix. He is screaming in the loop.</i>
+                                    </font>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <p><b>Active Research Division:</b></p>
+
+                        <!-- Томас Грин (Главный архитектор) -->
+                        <table class="staff-border" border="1" cellpadding="8" cellspacing="0" width="100%">
+                            <tr>
+                                <td width="60" bgcolor="#000" align="center" style="background-color:#000000 !important;"><img width="50" height="60" style="image-rendering:pixelated;" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAKCAYAAACwEB6RAAAAM0lEQVQYV2NkQAOMUIwBShInw8gEETZCMbIKmGCKkFXAhG4VNMEUIasgCHITmAmw9v8HAC9vBAn30p9VAAAAAElFTkSuQmCC"></td>
+                                <td>
+                                    <font size="2" face="Courier New">
+                                        <b>ID:</b> #001-GREEN-T | <b>NAME:</b> Thomas Green<br>
+                                        <b>ROLE:</b> Core Architecture Developer<br>
+                                        <b>STATUS:</b> <span style="color:#ff4d4d !important;"><b>DELETED FROM PHYSICAL FRAME</b></span>
+                                    </font>
+                                </td>
+                            </tr>
+                        </table>
+                        <br>
+
+                        <!-- Доктор Арис (Его друг) -->
+                        <table class="staff-border" border="1" cellpadding="8" cellspacing="0" width="100%">
+                            <tr>
+                                <td width="60" bgcolor="#000" align="center" style="background-color:#000000 !important;"><img width="50" height="60" style="image-rendering:pixelated;" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAKCAYAAACwEB6RAAAAM0lEQVQYV2NkQAOMUIwBShInw8gEETZCMbIKmGCKkFXAhG4VNMEUIasgCHITmAmw9v8HAC9vBAn30p9VAAAAAElFTkSuQmCC"></td>
+                                <td>
+                                    <font size="2" face="Courier New">
+                                        <b>ID:</b> #002-ARIS-D | <b>NAME:</b> Dr. David Aris<br>
+                                        <b>ROLE:</b> Synaptic Chamber Supervisor<br>
+                                        <b>STATUS:</b> FRACTIONED INTO SECTOR 0
+                                    </font>
+                                </td>
+                            </tr>
+                        </table>
+
+                    </td>
+                </tr>
+            </table>
+
+        </td>
+    </tr>
+    <!-- Нижний серый футер с рабочей ссылкой возврата -->
+    <tr height="40">
+        <td align="center" style="background-color: #C0C0C0; border-top:2px solid #808080;">
+            <a href="index.html">Back to Main Hub</a>
+        </td>
+    </tr>
+</table>
+
+</body>
+</html>
